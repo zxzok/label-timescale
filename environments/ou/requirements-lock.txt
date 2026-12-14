@@ -1,0 +1,7 @@
+# Exact environment used for the archived paper-profile results
+python==3.14.4
+numpy==2.4.4
+scipy==1.17.0
+pandas==3.0.0
+matplotlib==3.10.8
+pytest==9.0.3
